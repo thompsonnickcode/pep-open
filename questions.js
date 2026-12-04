@@ -155,9 +155,11 @@ const questionBank = {
                 topic: "Applied reasoning",
                 explanation: "Six hours pass. The clock loses 6 × 5 = 30 minutes, so it displays 1:30 p.m."
             },
-
             {
-                question: "Four boxes contain 2, 4, 8 and 16 balls respectively. Each box contains twice as many as the previous box. How many balls are in the first six boxes altogether?",
+               
+                question: "The first four boxes in a sequence contain 2, 4, 8 and 16 balls respectively. Each subsequent box contains twice as many balls as the previous box. How many balls are in the first six boxes altogether?",
+ 
+
                 options: ["62", "96", "124", "126"],
                 answer: 3,
                 topic: "Pattern application",
