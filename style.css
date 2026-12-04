@@ -1,0 +1,505 @@
+
+/* =========================================
+   PEP OPEN
+   Official Website Stylesheet
+   Version: 0.1.0
+   ========================================= */
+
+
+/* 1. BRAND DESIGN SYSTEM */
+
+:root {
+    --primary: #103c2b;
+    --secondary: #216044;
+    --accent: #f8d34c;
+    --light-green: #edf5ef;
+    --background: #f8fafc;
+    --white: #ffffff;
+    --text: #172b21;
+    --muted: #52675b;
+    --border: #dce6df;
+
+    --radius: 14px;
+    --shadow: 0 4px 16px rgba(16, 60, 43, 0.07);
+    --transition: 0.2s ease;
+}
+
+
+/* 2. GLOBAL RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    line-height: 1.3;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* 3. HEADER AND NAVIGATION */
+
+.site-header {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 20px 0;
+    border-bottom: 3px solid var(--accent);
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.site-header h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 8px 0;
+    transition: color var(--transition);
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+
+/* 4. HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color: var(--white);
+    padding: 90px 0;
+}
+
+.hero .container {
+    max-width: 1200px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+.hero p:not(.eyebrow) {
+    font-size: 1.1rem;
+    max-width: 650px;
+    color: var(--light-green);
+    margin-bottom: 30px;
+}
+
+
+/* 5. PRIMARY BUTTON */
+
+.primary-button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--primary);
+    padding: 14px 28px;
+    border-radius: 9px;
+    font-weight: 700;
+
+    transition:
+        background-color var(--transition),
+        transform var(--transition);
+}
+
+.primary-button:hover {
+    background-color: #ffe17a;
+    transform: translateY(-2px);
+}
+
+
+/* 6. GENERAL SECTIONS */
+
+.section {
+    padding: 65px 0;
+}
+
+.section h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.section > .container > p {
+    color: var(--muted);
+}
+
+
+/* 7. GRADE SELECTION */
+
+.grade-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.grade-card {
+    background-color: var(--white);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--secondary);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.grade-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(16, 60, 43, 0.12);
+}
+
+.grade-card h3 {
+    color: var(--primary);
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.grade-card p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.grade-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--secondary);
+    color: var(--white);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.grade-card button:disabled {
+    background-color: var(--light-green);
+    color: var(--muted);
+    cursor: not-allowed;
+}
+
+
+/* 8. SUBJECT SELECTION */
+
+#subjects {
+    background-color: var(--light-green);
+}
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.subject-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: var(--shadow);
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition);
+}
+
+.subject-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--secondary);
+}
+
+.subject-card h3 {
+    color: var(--secondary);
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.subject-card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+
+/* 9. SUBJECT ACCENT COLOURS */
+
+.subject-card:nth-child(1) {
+    border-top: 4px solid #3474bd;
+}
+
+.subject-card:nth-child(2) {
+    border-top: 4px solid #8c5bb5;
+}
+
+.subject-card:nth-child(3) {
+    border-top: 4px solid #25865c;
+}
+
+.subject-card:nth-child(4) {
+    border-top: 4px solid #bd882c;
+}
+
+.subject-card:nth-child(5) {
+    border-top: 4px solid #bd5474;
+}
+
+.subject-card:nth-child(6) {
+    border-top: 4px solid #397d91;
+}
+
+
+/* 10. HIGHLY PROFICIENT CHALLENGE */
+
+.challenge {
+    background-color: var(--background);
+}
+
+.challenge .container {
+    background-color: #fff6d8;
+    border: 1px solid #e9d79b;
+    border-left: 5px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 35px;
+}
+
+.challenge h2 {
+    color: #644d16;
+}
+
+.challenge .container p {
+    color: #705923;
+}
+
+
+/* 11. ABOUT SECTION */
+
+#about {
+    background-color: var(--white);
+}
+
+#about p {
+    max-width: 850px;
+    margin-bottom: 18px;
+}
+
+
+/* 12. FOOTER */
+
+.site-footer {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 45px 0;
+    text-align: center;
+}
+
+.site-footer h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.site-footer p {
+    color: var(--light-green);
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.site-footer p:first-of-type {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.site-footer p:last-child {
+    max-width: 650px;
+    margin: 20px auto 0;
+    font-size: 0.8rem;
+}
+
+
+/* 13. ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #3474bd;
+    outline-offset: 5px;
+}
+
+.site-header a:focus-visible,
+.hero a:focus-visible {
+    outline-color: var(--accent);
+}
+
+::selection {
+    background-color: var(--accent);
+    color: var(--primary);
+}
+
+
+/* 14. TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .grade-grid,
+    .subject-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .section {
+        padding: 45px 0;
+    }
+
+}
+
+
+/* 15. MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .site-header .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .site-header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p:not(.eyebrow) {
+        font-size: 1rem;
+    }
+
+    .grade-grid,
+    .subject-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .grade-card,
+    .subject-card {
+        padding: 22px;
+    }
+
+    .challenge .container {
+        padding: 24px;
+    }
+
+    .primary-button {
+        text-align: center;
+        width: 100%;
+    }
+
+}
+
+
+/* 16. REDUCED MOTION SUPPORT */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .primary-button:hover,
+    .grade-card:hover,
+    .subject-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   END OF PEP OPEN STYLESHEET
+   ========================================= */
