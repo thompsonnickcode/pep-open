@@ -497,6 +497,245 @@ button:focus-visible {
         transform: none;
     }
 
+/* =========================================
+   PEP OPEN ASSESSMENT ENGINE
+   ========================================= */
+
+.assessment-section {
+    padding: 0;
+}
+
+.assessment-section:has(#assessment:not([hidden])) {
+    padding: 45px 0;
+}
+
+#assessment {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    scroll-margin-top: 20px;
+}
+
+#assessment[hidden] {
+    display: none;
+}
+
+#assessment:focus {
+    outline: none;
+}
+
+#assessment h2,
+#assessment h3,
+#assessment h4 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.assessment-subjects,
+.result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.quiz-button {
+    background-color: var(--secondary);
+    color: var(--white);
+    border: none;
+    border-radius: 9px;
+    padding: 13px 24px;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.quiz-button:hover:not(:disabled) {
+    background-color: var(--primary);
+}
+
+.quiz-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.secondary-button {
+    background-color: var(--light-green);
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 12px 20px;
+    cursor: pointer;
+    min-height: 44px;
+    margin-top: 12px;
+}
+
+.quiz-progress {
+    display: block;
+    width: 100%;
+    height: 14px;
+    margin: 20px 0;
+    accent-color: var(--secondary);
+}
+
+.question-topic {
+    color: var(--secondary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.quiz-question {
+    font-size: 1.35rem;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.quiz-options {
+    border: none;
+    min-width: 0;
+    margin: 20px 0;
+}
+
+.quiz-options legend {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.quiz-option:hover {
+    background-color: var(--light-green);
+}
+
+.quiz-option:has(input:checked) {
+    border-color: var(--secondary);
+    background-color: var(--light-green);
+}
+
+.quiz-option input {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: var(--secondary);
+}
+
+.quiz-option:focus-within {
+    outline: 3px solid #3474bd;
+    outline-offset: 3px;
+}
+
+.quiz-option.correct-option {
+    border-color: #21834c;
+    background-color: #e8f5eb;
+}
+
+.quiz-option.incorrect-option {
+    border-color: #b94040;
+    background-color: #fff0f0;
+}
+
+.feedback-box {
+    padding: 20px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.correct-feedback {
+    background-color: #e8f5eb;
+    border-left: 4px solid #21834c;
+}
+
+.incorrect-feedback {
+    background-color: #fff0f0;
+    border-left: 4px solid #b94040;
+}
+
+.results-heading {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.score-display {
+    font-size: clamp(3rem, 8vw, 4.5rem);
+    font-weight: 800;
+    color: var(--secondary);
+    margin: 15px 0;
+}
+
+.review-topics {
+    padding: 20px;
+    background-color: var(--light-green);
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.review-topics ul {
+    padding-left: 24px;
+}
+
+.review-card {
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.review-correct {
+    border-left: 5px solid #21834c;
+}
+
+.review-incorrect {
+    border-left: 5px solid #b94040;
+}
+
+.assessment-note {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+
+    #assessment {
+        padding: 20px;
+    }
+
+    .quiz-question {
+        font-size: 1.15rem;
+    }
+
+    .quiz-option {
+        padding: 14px;
+    }
+
+    .quiz-button,
+    .secondary-button {
+        width: 100%;
+    }
+
+    .assessment-subjects,
+    .result-actions {
+        flex-direction: column;
+    }
+
+}
+
 }
 
 
