@@ -9,7 +9,40 @@ preparing for the Primary Exit Profile (PEP).
 
 ## Project Status
 
-Early Development — Version 0.1.0 (planned)
+
+## Project Status
+
+Public Alpha — Version 0.1.0
+
+## Live Application
+
+Visit PEP Open:
+
+https://YOUR-USERNAME.github.io/pep-open/
+
+## Currently Available
+
+- Grade 6 Mathematics practice assessment
+- Grade 6 Ability Test practice assessment
+- 20 original practice questions
+- Automatic marking
+- Detailed answer explanations
+- Performance summaries
+- Recommended topics for review
+- Responsive mobile-friendly interface
+
+## Development Status
+
+PEP Open is in early public development.
+
+The platform currently provides introductory
+practice assessments and is not intended to
+replace comprehensive PEP preparation.
+
+Additional subjects, advanced assessments and
+educational resources are planned for future
+releases.
+
 
 ## Mission
 
