@@ -1,0 +1,14 @@
+
+{
+  "name": "pep-open",
+  "version": "0.1.0",
+  "description": "Open-source educational platform for Jamaican PEP students.",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
