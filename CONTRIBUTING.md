@@ -95,3 +95,21 @@ accessibility and project relevance.
 
 Thank you for helping improve educational access
 for Jamaican learners.
+
+## Educational Question Validation
+
+All new educational questions should follow the
+PEP Open Question Validation Framework.
+
+[Read the Question Validation Framework](docs/QUESTION_VALIDATION.md)
+
+Contributors should document answer accuracy,
+explanation quality, curriculum relevance and
+remaining limitations.
+
+Self-reviewed questions must not be represented
+as independently validated.
+
+Educational content should satisfy applicable
+review requirements before being included in
+a validated release.
